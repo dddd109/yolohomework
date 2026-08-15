@@ -1,0 +1,18 @@
+# 这里的 path 一定要写你硬盘上的真实绝对路径
+# 注意：Windows 路径里的反斜杠 \ 最好改成正斜杠 /，或者双斜杠 \\
+path: D:/Users/AD/vscode/code/homework/fa031/NEU-DET
+
+train: train.txt  # 你的 train.txt (相对于 path)
+val: val.txt      # 你的 val.txt (相对于 path)
+
+# 这样配置后，YOLO 的寻找逻辑是：
+# 1. 先找到 path: D:/Users/AD/vscode/code/homework/fa031/NEU-DET
+# 2. 读取 val.txt 里的内容: ./valid/images/xxx.jpg
+# 3. 拼接: D:/Users/AD/vscode/code/homework/fa031/NEU-DET/./valid/images/xxx.jpg
+# 4. 成功找到！
+
+# train: fa031/NEU-DET/train/images
+# val: fa031/NEU-DET/valid/images
+
+nc: 6
+names: ['crazing', 'inclusion', 'patches', 'pitted_surface', 'rolled-in_scale', 'scratches']

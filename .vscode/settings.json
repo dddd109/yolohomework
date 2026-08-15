@@ -1,0 +1,9 @@
+{
+    // 将下面的路径换成你自己的虚拟环境里的 python.exe 绝对路径
+    // 注意：Windows路径里的反斜杠 \ 需要写成双斜杠 \\
+    "python.defaultInterpreterPath": "C:\\Users\\AD\\.conda\\envs\\torch\\python.exe",
+    
+    // 告诉终端启动时自动激活环境
+    "python.terminal.activateEnvironment": true
+
+}
